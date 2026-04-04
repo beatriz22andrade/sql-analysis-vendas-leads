@@ -29,6 +29,8 @@ Os projetos foram baseados em um **ERD (Diagrama Entidade-Relacionamento)** forn
 * **SQL / PostgreSQL** (via pgAdmin 4)
 * **Microsoft Excel** (Visualização e Dashboarding)
 
+* ⚠️ **Nota sobre os dados:** Os conjuntos de dados utilizados nestes projetos são fictícios, fornecidos pela plataforma de ensino para fins estritamente didáticos. O foco dos projetos foi a aplicação técnica de lógica SQL e a resolução de problemas de negócio simulados.
+
 ## 👩‍🎓 Autora
 **Beatriz Silva Andrade**
 * Estudante de Ciência da Computação - UFG
